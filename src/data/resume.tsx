@@ -104,9 +104,21 @@ export const DATA = {
       title: "Full Stack Developer Intern",
       logoUrl: "/vaid.png",
       start: "May 2025",
-      end: "Present",
+      end: "Jul 2025",
       description:
         "I designed and built secure APIs, structured database models to manage user roles and permissions, and ensured proper access control across different user types. This helped create a scalable and secure backend system aligned with real-world authorization needs.",
+    },
+    {
+      company: "AP Moller Maersk",
+      href: "https://www.maersk.com/about",
+      badges: [],
+      location: "Onsite",
+      title: "Software Engineer Intern",
+      logoUrl: "/maersk.png",
+      start: "Jul 2025",
+      end: "Present",
+      description:
+        "Supported Maersk’s Star Connect Voyage team to build automations, AI-driven features, and operational dashboards that improve vessel safety, operational efficiency, and platform stability.",
     },
   ],
   education: [
